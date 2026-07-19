@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:70px;
+}
+
+.hero img{
+    width:400px;
+}
+
+.text h2{
+    font-size:45px;
+}
+
+.text p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+.buy{
+    background:white;
+    color:#0099ff;
+    border:2px solid #0099ff;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.buy:hover{
+    background:#0099ff;
+    color:white;
+    box-shadow:0 0 20px #0099ff;
+}
+
+.more{
+    background:#0099ff;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+.title{
+    text-align:center;
+    margin:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:60px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:180px;
+}
+
+.card button{
+    margin-top:15px;
+    background:#0099ff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.about{
+    width:80%;
+    margin:60px auto;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.advantages{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.advantages div{
+    width:220px;
+    background:rgb(255, 248, 248);
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+    font-size:18px;
+    transition:0.3s;
+}
+
+.advantages div:hover{
+    transform:translateY(-8px);
+    background:#0099ff;
+    color:white;
+}
+.specs{
+    width:80%;
+    margin:70px auto;
+    text-align:center;
+}
+
+.specs h2{
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+th{
+    background:#0099ff;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#eaf6ff;
+}
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+footer{
+    margin-top:auto;
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.stats{
+    width:80%;
+    margin:70px auto;
+    text-align:center;
+}
+
+.stats h2{
+    font-size:35px;
+    margin-bottom:35px;
+}
+
+.stats-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    width:220px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.stat:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(0,153,255,0.5);
+}
+
+.stat h3{
+    font-size:40px;
+    color:#0099ff;
+    margin-bottom:10px;
+}
+
+.stat p{
+    font-size:18px;
+    color:#444;
+}
+/* Контакты */
+
+.contact-form{
+    width: 500px;
+    max-width: 90%;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #1d1d1d;
+    color: white;
+    font-size: 16px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color: #bdbdbd;
+}
+
+.contact-form textarea{
+    resize: none;
+}
+
+.contact-form button{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #0066ff;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contact-form button:hover{
+    background: #004ecc;
+}
+
