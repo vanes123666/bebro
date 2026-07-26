@@ -52,6 +52,8 @@ nav a{
     border-radius:30px;
     cursor:pointer;
     transition:.3s;
+    display:inline-block;
+    text-decoration:none;
 }
 
 .buy:hover{
@@ -68,6 +70,8 @@ nav a{
     border-radius:30px;
     cursor:pointer;
     margin-left:10px;
+    display:inline-block;
+    text-decoration:none;
 }
 
 .title{
@@ -283,3 +287,88 @@ footer{
     background: #004ecc;
 }
 
+.cart-btn {
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    display:inline-block;
+    text-decoration:none;
+}
+.cart-btn:hover{
+    background-color: #222;
+    color:white;
+}
+.cart-item{
+    width:850px;
+    margin:30px auto;
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:#686565;
+    padding:20px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.cart-item img{
+    width:170px;
+    height:120px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.cart-info{
+    flex:1;
+}
+
+.cart-info h2{
+    margin:0;
+    color:white;
+    font-size:28px;
+}
+
+.price{
+    color:#00d26a;
+    font-size:24px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.remove-btn{
+    background:#ff3b30;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.remove-btn:hover{
+    background:#bdbdbd;
+    transform:scale(1.05);
+}
+#cart{
+    width: 70%;
+    margin: 40px auto;
+}
+
+#cart h2{
+    text-align: center;
+    color: black;
+}
+a.cart-btn{
+    display: inline-block;
+    text-decoration: none;
+    margin: 20px auto 0;
+}
+a.cart-btn{
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    text-decoration: none;
+}

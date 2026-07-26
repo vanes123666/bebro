@@ -11,10 +11,12 @@
     <h1>ASUS Магазин</h1>
 
     <nav>
-        <a href="#">Главная</a>
+        <a href="./index.html">Главная</a>
         <a href="./catolog.html">Каталог</a>
         <a href="./contakts.html">Контакты</a>
+        <a href="./cart.html" class="cart-btn">Корзина Товаров</a>
     </nav>
+
 </header>
 
 <section class="hero">
@@ -22,8 +24,8 @@
         <h2>Ноутбуки ASUS</h2>
         <p>Лучшие ноутбуки для работы учебы и игр.</p>
 
-        <button class="buy"> <a href="./catolog.html">Купить</a></button>
-        <button class="more"> <a href="./catolog.html">Смотреть больше</a></button>
+        <a class="buy" href="./catolog.html">Купить</a>
+        <a class="more" href="./catolog.html">Смотреть больше</a>
     </div>
 
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5NaOCU47XBJ0TJOnCctBmoRNK5oXwc_P_tAa-JrF2oA&s=10" alt="ASUS">
@@ -37,26 +39,24 @@
     <img src="https://avatars.mds.yandex.net/i?id=db5a0121f20c51b01738a72e3c8cc42454788914-16545906-images-thumbs&n=13" alt="">
     <h3>ASUS Vivobook 15</h3>
     <p>429 990 ₸</p>
-    <button>Купить</button>
+    <button onclick="addToCart('ASUS Vivobook 15', 429990, 'https://avatars.mds.yandex.net/i?id=db5a0121f20c51b01738a72e3c8cc42454788914-16545906-images-thumbs&n=13')">Купить</button>
 </div>
 
 <div class="card">
     <img src="https://avatars.mds.yandex.net/i?id=e40b24502788766e47b36cac5de7fe117d04c4d6-5650576-images-thumbs&n=13" alt="">
     <h3>ASUS TUF A15</h3>
     <p>699 990 ₸</p>
-    <button>Купить</button>
+    <button onclick="addToCart('ASUS TUF A15', 699990, 'https://avatars.mds.yandex.net/i?id=e40b24502788766e47b36cac5de7fe117d04c4d6-5650576-images-thumbs&n=13')">Купить</button>
 </div>
 
 <div class="card">
     <img src="https://avatars.mds.yandex.net/i?id=b98da4cf750c9ffc24bbe69dad77a752d2b0c413-10995513-images-thumbs&n=13" alt="">
     <h3>ASUS ROG G16</h3>
     <p>999 990 ₸</p>
-    <button>Купить</button>
+    <button onclick="addToCart('ASUS ROG G16', 999990, 'https://avatars.mds.yandex.net/i?id=b98da4cf750c9ffc24bbe69dad77a752d2b0c413-10995513-images-thumbs&n=13')">Купить</button>
 </div>
 
 </section>
-
-
 
 <section class="about">
     <h2>Почему выбирают ASUS?</h2>
@@ -139,5 +139,6 @@
     <p>© 2026 ASUS Store</p>
 </footer>
 
+<script src="./script.js"></script>
 </body>
 </html>

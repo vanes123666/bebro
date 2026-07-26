@@ -14,6 +14,7 @@
         <a href="./index.html">Главная</a>
         <a href="./catolog.html">Каталог</a>
         <a href="./contakts.html">Контакты</a>
+        <a href="./cart.html" class="cart-btn">Корзина товаров</a>
     </nav>
 </header>
 
@@ -32,21 +33,21 @@
         <img src="https://avatars.mds.yandex.net/i?id=202a96e758008ec43ff5353005064577e65d5d52-9229279-images-thumbs&n=13" alt="Zenbook">
         <h3>ASUS Zenbook 14 OLED</h3>
         <p>599 990 ₸</p>
-        <button>Купить</button>
+        <button onclick="addToCart('ASUS Zenbook 14 OLED', 599990, 'https://avatars.mds.yandex.net/i?id=202a96e758008ec43ff5353005064577e65d5d52-9229279-images-thumbs&n=13')">Купить</button>
     </div>
 
     <div class="card">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwoicfOPX0UuR4CBHBCz9skRXxsPNzpXlZA4XLx_sKdg&s=10" alt="ExpertBook">
         <h3>ASUS ExpertBook B5</h3>
         <p>499 990 ₸</p>
-        <button>Купить</button>
+        <button onclick="addToCart('ASUS ExpertBook B5', 499990, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwoicfOPX0UuR4CBHBCz9skRXxsPNzpXlZA4XLx_sKdg&s=10')">Купить</button>
     </div>
 
     <div class="card">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGxfRclnogylrQkqjm3S_N9KMSPVzFlOfRl3Zcbgd-IQ&s=10" alt="Vivobook Go">
         <h3>ASUS Vivobook Go 15</h3>
         <p>289 990 ₸</p>
-        <button>Купить</button>
+        <button onclick="addToCart('ASUS Vivobook Go 15', 289990, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGxfRclnogylrQkqjm3S_N9KMSPVzFlOfRl3Zcbgd-IQ&s=10')">Купить</button>
     </div>
 
 </section>
@@ -66,5 +67,6 @@
     <p>© 2026 ASUS Store</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
